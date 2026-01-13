@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ricas Recetas | Félix Puente Bienestar y Salud Natural</title>
+  <meta name="description" content="Libro gratuito: Ricas recetas para personas con diabetes y sus familiares. Descarga gratis.">
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { inter: ['Inter', 'sans-serif'] },
+          colors: {
+            brandBlue: '#0ea5e9',
+            brandIndigo: '#1e40af',
+            brandGreen: '#10b981',
+            brandGreenDark: '#065f46'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .btn-gradient {
+      background-image: linear-gradient(135deg, #0ea5e9 0%, #10b981 100%);
+    }
+    :focus-visible { outline: 3px solid #0ea5e9; outline-offset: 2px; }
+  </style>
+</head>
+<body class="font-inter bg-white text-slate-800">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 bg-white shadow z-50">
+    <nav class="max-w-7xl mx-auto px-4 flex items-center justify-between h-16">
+      <div>
+        <span class="font-bold text-brandIndigo">Félix Puente</span>
+        <span class="text-sm text-slate-600"> | Bienestar y Salud Natural</span>
+      </div>
+      <div class="hidden md:flex gap-6">
+        <a href="#descripcion" class="hover:text-brandBlue">Descripción</a>
+        <a href="#features" class="hover:text-brandBlue">Características</a>
+        <a href="#testimonios" class="hover:text-brandBlue">Testimonios</a>
+        <a href="https://www.dropbox.com/scl/fi/vqcxkv0u1jnk0pn3d21ek/ricas-recetas-personas-diabetes-familiares.pdf?rlkey=339msim88k4726808ittmlb50&st=qwwwgcom&dl=0=undefined&aff=pfelix&_b=NDkxMTE1O3Byb25haWxjb21wbGV4MjQuY29tL2hlbHAvYWZmaWxpYXRlcy5waHA7dW5kZWZpbmVkO3RleHQ7MzsyOTQ7ZmU7dW5kZWZpbmVk"
+           target="_blank" rel="noopener noreferrer"
+           class="px-4 py-2 rounded-lg text-white btn-gradient font-semibold">Descarga Gratis</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-7xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h1 class="text-3xl md:text-4xl font-bold text-slate-900">Ricas Recetas para personas con diabetes y sus familiares</h1>
+      <p class="mt-4 text-slate-700">Un libro práctico y honesto para tu día a día. Sabor agradable, formato cómodo y apoyo a tu energía activa.</p>
+      <div class="mt-6 flex gap-4">
+        <a href="https://www.dropbox.com/scl/fi/vqcxkv0u1jnk0pn3d21ek/ricas-recetas-personas-diabetes-familiares.pdf?rlkey=339msim88k4726808ittmlb50&st=qwwwgcom&dl=0=undefined&aff=pfelix&_b=NDkxMTE1O3Byb25haWxjb21wbGV4MjQuY29tL2hlbHAvYWZmaWxpYXRlcy5waHA7dW5kZWZpbmVkO3RleHQ7MzsyOTQ7ZmU7dW5kZWZpbmVk"
+           target="_blank" rel="noopener noreferrer"
+           class="px-5 py-3 rounded-lg text-white btn-gradient font-semibold">Descarga Gratis</a>
+      </div>
+    </div>
+    <div>
+      <img src="https://kookinglab.com/wp-content/uploads/portada-recetario-cocina-gratuito-ricas-recetas-personas-diabetes-familiares-1024x585.webp"
+           alt="Portada del libro Ricas Recetas para personas con diabetes y sus familiares"
+           class="rounded-xl shadow-md object-cover w-full h-64 md:h-80">
+    </div>
+  </section>
+
+  <!-- Descripción -->
+  <section id="descripcion" class="bg-slate-50 py-12 px-4">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-2xl font-semibold text-slate-900">Descripción del Producto</h2>
+      <p class="mt-4 text-slate-700">Este libro reúne recetas pensadas para un uso cotidiano, fáciles de preparar y con sabor natural. Diseñado para apoyar un estilo de vida activo y consciente, sin promesas médicas, solo ideas honestas para tu bienestar.</p>
+    </div>
+  </section>
+
+  <!-- Características -->
+  <section id="features" class="py-12 px-4">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-2xl font-semibold text-slate-900">Características</h2>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl shadow-md border bg-white">
+          <h3 class="font-semibold text-slate-900">Absorción rápida</h3>
+          <p class="mt-2 text-sm text-slate-700">Recetas pensadas para momentos clave.</p>
+        </div>
+        <div class="p-6 rounded-xl shadow-md border bg-white">
+          <h3 class="font-semibold text-slate-900">Uso sencillo</h3>
+          <p class="mt-2 text-sm text-slate-700">Indicaciones claras y fáciles de seguir.</p>
+        </div>
+        <div class="p-6 rounded-xl shadow-md border bg-white">
+          <h3 class="font-semibold text-slate-900">Portabilidad</h3>
+          <p class="mt-2 text-sm text-slate-700">Opciones prácticas para llevar contigo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section id="testimonios" class="bg-slate-50 py-12 px-4">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-2xl font-semibold text-slate-900">Testimonios</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl shadow-md border bg-white">
+          <p class="text-sm text-slate-700">“Me ayudó a organizar opciones rápidas y con buen sabor para mi día a día.”</p>
+          <p class="mt-3 font-semibold text-slate-900">María — Emprendedora activa</p>
+        </div>
+        <div class="p-6 rounded-xl shadow-md border bg-white">
+          <p class="text-sm text-slate-700">“Me dio alternativas portátiles para el trabajo de campo, sin complicarme.”</p>
+          <p class="mt-3 font-semibold text-slate-900">Luis — Técnico de campo</p>
+        </div>
+        <div class="p-6 rounded-xl shadow-md border bg-white">
+          <p class="text-sm text-slate-700">“Como mamá ocupada, agradezco lo simple y directo de las recetas.”</p>
+          <p class="mt-3 font-semibold text-slate-900">Andrea — Mamá ocupada</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t py-6 px-4 text-center text-sm text-slate-600">
+    © <span id="year"></span> Félix Puente | Bienestar y Salud Natural. Todos los derechos reservados.
+  </footer>
+
+  <script>
+   
